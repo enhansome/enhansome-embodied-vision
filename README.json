@@ -666,7 +666,7 @@
                 "open_issues": 29,
                 "owner": "jacobkrantz",
                 "repo": "VLN-CE",
-                "stars": 907,
+                "stars": 908,
                 "topics": [
                   "ai",
                   "computer-vision",
@@ -694,7 +694,7 @@
                 "open_issues": 29,
                 "owner": "jacobkrantz",
                 "repo": "VLN-CE",
-                "stars": 907,
+                "stars": 908,
                 "topics": [
                   "ai",
                   "computer-vision",
@@ -722,7 +722,7 @@
                 "open_issues": 29,
                 "owner": "jacobkrantz",
                 "repo": "VLN-CE",
-                "stars": 907,
+                "stars": 908,
                 "topics": [
                   "ai",
                   "computer-vision",
@@ -779,7 +779,7 @@
                 "open_issues": 2,
                 "owner": "YicongHong",
                 "repo": "Recurrent-VLN-BERT",
-                "stars": 211,
+                "stars": 210,
                 "topics": [
                   "bert",
                   "cvpr-oral",
@@ -2024,7 +2024,7 @@
             "open_issues": 282,
             "owner": "allenai",
             "repo": "ai2thor",
-            "stars": 1835,
+            "stars": 1834,
             "topics": [
               "artificial-intelligence",
               "computer-vision",
@@ -2072,7 +2072,7 @@
             "open_issues": 58,
             "owner": "niessner",
             "repo": "Matterport",
-            "stars": 1273,
+            "stars": 1275,
             "topics": [
               "3d-reconstruction",
               "semantic-scene-understanding"
@@ -2266,7 +2266,7 @@
             "open_issues": 282,
             "owner": "allenai",
             "repo": "ai2thor",
-            "stars": 1835,
+            "stars": 1834,
             "topics": [
               "artificial-intelligence",
               "computer-vision",
@@ -2388,7 +2388,7 @@
             "open_issues": 59,
             "owner": "xavierpuigf",
             "repo": "virtualhome",
-            "stars": 647,
+            "stars": 648,
             "topics": [
               "computer-vision",
               "deep-learning",
@@ -2502,7 +2502,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T00:17:27.398Z",
+    "last_updated": "2026-12-01T08:31:51.001Z",
     "original_repository_info": {
       "archived": false,
       "description": "Reading list for research topics in embodied vision",
