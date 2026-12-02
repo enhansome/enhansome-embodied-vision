@@ -1835,7 +1835,7 @@
                 "open_issues": 17,
                 "owner": "alfworld",
                 "repo": "alfworld",
-                "stars": 925,
+                "stars": 926,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:45:37.243Z"
@@ -2024,7 +2024,7 @@
             "open_issues": 282,
             "owner": "allenai",
             "repo": "ai2thor",
-            "stars": 1834,
+            "stars": 1836,
             "topics": [
               "artificial-intelligence",
               "computer-vision",
@@ -2051,7 +2051,7 @@
             "open_issues": 67,
             "owner": "facebookresearch",
             "repo": "Replica-Dataset",
-            "stars": 1355,
+            "stars": 1356,
             "topics": []
           },
           "first_seen": "2026-08-29T01:45:37.243Z"
@@ -2266,7 +2266,7 @@
             "open_issues": 282,
             "owner": "allenai",
             "repo": "ai2thor",
-            "stars": 1834,
+            "stars": 1836,
             "topics": [
               "artificial-intelligence",
               "computer-vision",
@@ -2367,7 +2367,7 @@
             "open_issues": 17,
             "owner": "alfworld",
             "repo": "alfworld",
-            "stars": 925,
+            "stars": 926,
             "topics": []
           },
           "first_seen": "2026-08-29T01:45:37.243Z"
@@ -2502,7 +2502,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T08:31:51.001Z",
+    "last_updated": "2026-12-02T15:07:23.720Z",
     "original_repository_info": {
       "archived": false,
       "description": "Reading list for research topics in embodied vision",
